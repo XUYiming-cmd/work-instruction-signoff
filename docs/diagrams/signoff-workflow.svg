@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 787" width="510" height="787" role="img" aria-labelledby="title desc"><title id="title">From PDF to signed copy</title><desc id="desc">从原始 PDF 到签署回执</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#47657c"/></marker></defs>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif;fill:#153346}.head{font-size:22px;font-weight:700}.sub{font-size:14px}.en{font-size:16px;font-weight:600}.zh{font-size:15px}.edge{fill:none;stroke:#47657c;stroke-width:2;marker-end:url(#arrow)}.label{font-size:12px}</style>
+<rect width="510" height="787" fill="#fff"/><text x="20" y="27" class="head">From PDF to signed copy</text><text x="20" y="50" class="sub">从原始 PDF 到签署回执</text>
+<rect x="20" y="66" width="365" height="59" rx="8" fill="#eef3f7" stroke="#9cabb3"/>
+<text class="en" x="202.5" y="90" text-anchor="middle">Sender · Upload PDF and assign signer</text><text class="zh" x="202.5" y="112" text-anchor="middle">发起人 · 上传普通文件并指定签署人</text>
+<rect x="20" y="173" width="365" height="59" rx="8" fill="#eef3f7" stroke="#9cabb3"/>
+<text class="en" x="202.5" y="197" text-anchor="middle">Signer · Open pending PDF</text><text class="zh" x="202.5" y="219" text-anchor="middle">签署人 · 从待办打开原件</text>
+<rect x="20" y="280" width="365" height="59" rx="8" fill="#eef3f7" stroke="#9cabb3"/>
+<text class="en" x="202.5" y="304" text-anchor="middle">Confirm reading</text><text class="zh" x="202.5" y="326" text-anchor="middle">签署人 · 确认已阅读</text>
+<rect x="20" y="387" width="365" height="59" rx="8" fill="#eef3f7" stroke="#9cabb3"/>
+<text class="en" x="202.5" y="411" text-anchor="middle">Draw a signature</text><text class="zh" x="202.5" y="433" text-anchor="middle">签署人 · 在签名板手写</text>
+<rect x="20" y="494" width="365" height="59" rx="8" fill="#eef3f7" stroke="#9cabb3"/>
+<text class="en" x="202.5" y="518" text-anchor="middle">Find copy recipients by employee ID</text><text class="zh" x="202.5" y="540" text-anchor="middle">签署人 · 按工号选择抄送人</text>
+<rect x="20" y="601" width="365" height="59" rx="8" fill="#eef3f7" stroke="#9cabb3"/>
+<text class="en" x="202.5" y="625" text-anchor="middle">Submit signature and copies</text><text class="zh" x="202.5" y="647" text-anchor="middle">签署人 · 提交签名并抄送</text>
+<rect x="20" y="708" width="365" height="59" rx="8" fill="#e4f2ee" stroke="#9cabb3"/>
+<text class="en" x="202.5" y="732" text-anchor="middle">Recipient · Download signed PDF</text><text class="zh" x="202.5" y="754" text-anchor="middle">抄送人 · 下载带回执页的 PDF</text>
+<path class="edge" d="M 202.5 125 V 170"/>
+<path class="edge" d="M 202.5 232 V 277"/>
+<path class="edge" d="M 202.5 339 V 384"/>
+<path class="edge" d="M 202.5 446 V 491"/>
+<path class="edge" d="M 202.5 553 V 598"/>
+<path class="edge" d="M 202.5 660 V 705"/>
+<path class="edge" d="M 385 416.5 H 410 V 202.5 H 388"/>
+<text class="label" x="417" y="309.5">Abandon<tspan x="417" dy="18">放弃待签</tspan></text>
+</svg>

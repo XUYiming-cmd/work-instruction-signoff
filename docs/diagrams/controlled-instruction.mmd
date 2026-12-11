@@ -1,0 +1,12 @@
+flowchart TD
+    A["Issuer · Submit controlled revision / 发起人 · 上传受控版本与变更说明"]
+    B["Line lead · Review and sign / 产线组长 · 核对原件、审核签字"]
+    C["Manager · Approve and release / 管理人员 · 签字批准并发布"]
+    D["Assign active operators on the line / 系统 · 为本线在岗作业员生成签收任务"]
+    E["Operator · Read and acknowledge / 作业员 · 阅读并手写签收"]
+    F["Authorized recipient · View receipt / 获授权的接收人 · 查阅签署回执"]
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F

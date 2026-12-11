@@ -1,0 +1,15 @@
+flowchart TD
+    A["Sender · Upload PDF and assign signer / 发起人 · 上传普通文件并指定签署人"]
+    B["Signer · Open pending PDF / 签署人 · 从待办打开原件"]
+    C["Confirm reading / 签署人 · 确认已阅读"]
+    D["Draw a signature / 签署人 · 在签名板手写"]
+    E["Find copy recipients by employee ID / 签署人 · 按工号选择抄送人"]
+    F["Submit signature and copies / 签署人 · 提交签名并抄送"]
+    G["Recipient · Download signed PDF / 抄送人 · 下载带回执页的 PDF"]
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    D -->|"Abandon / 放弃待签"| B

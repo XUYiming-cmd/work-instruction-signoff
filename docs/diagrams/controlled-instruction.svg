@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 680" width="510" height="680" role="img" aria-labelledby="title desc"><title id="title">Controlled instruction approval</title><desc id="desc">受控指导书审核与批准</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#47657c"/></marker></defs>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif;fill:#153346}.head{font-size:22px;font-weight:700}.sub{font-size:14px}.en{font-size:16px;font-weight:600}.zh{font-size:15px}.edge{fill:none;stroke:#47657c;stroke-width:2;marker-end:url(#arrow)}.label{font-size:12px}</style>
+<rect width="510" height="680" fill="#fff"/><text x="20" y="27" class="head">Controlled instruction approval</text><text x="20" y="50" class="sub">受控指导书审核与批准</text>
+<rect x="20" y="66" width="365" height="59" rx="8" fill="#eef3f7" stroke="#9cabb3"/>
+<text class="en" x="202.5" y="90" text-anchor="middle">Issuer · Submit controlled revision</text><text class="zh" x="202.5" y="112" text-anchor="middle">发起人 · 上传受控版本与变更说明</text>
+<rect x="20" y="173" width="365" height="59" rx="8" fill="#eef3f7" stroke="#9cabb3"/>
+<text class="en" x="202.5" y="197" text-anchor="middle">Line lead · Review and sign</text><text class="zh" x="202.5" y="219" text-anchor="middle">产线组长 · 核对原件、审核签字</text>
+<rect x="20" y="280" width="365" height="59" rx="8" fill="#eef3f7" stroke="#9cabb3"/>
+<text class="en" x="202.5" y="304" text-anchor="middle">Manager · Approve and release</text><text class="zh" x="202.5" y="326" text-anchor="middle">管理人员 · 签字批准并发布</text>
+<rect x="20" y="387" width="365" height="59" rx="8" fill="#eef3f7" stroke="#9cabb3"/>
+<text class="en" x="202.5" y="411" text-anchor="middle">Assign active operators on the line</text><text class="zh" x="202.5" y="433" text-anchor="middle">系统 · 为本线在岗作业员生成签收任务</text>
+<rect x="20" y="494" width="365" height="59" rx="8" fill="#eef3f7" stroke="#9cabb3"/>
+<text class="en" x="202.5" y="518" text-anchor="middle">Operator · Read and acknowledge</text><text class="zh" x="202.5" y="540" text-anchor="middle">作业员 · 阅读并手写签收</text>
+<rect x="20" y="601" width="365" height="59" rx="8" fill="#e4f2ee" stroke="#9cabb3"/>
+<text class="en" x="202.5" y="625" text-anchor="middle">Authorized recipient · View receipt</text><text class="zh" x="202.5" y="647" text-anchor="middle">获授权的接收人 · 查阅签署回执</text>
+<path class="edge" d="M 202.5 125 V 170"/>
+<path class="edge" d="M 202.5 232 V 277"/>
+<path class="edge" d="M 202.5 339 V 384"/>
+<path class="edge" d="M 202.5 446 V 491"/>
+<path class="edge" d="M 202.5 553 V 598"/>
+</svg>
